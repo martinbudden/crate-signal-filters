@@ -954,7 +954,7 @@ checksum = "ebc1c04c71510c7f702b52b7c350734c9ff1295c464a03335b00bb84fc54f853"
 [[package]]
 name = "vqm"
 version = "0.1.21"
-source = "git+https://github.com/martinbudden/crate-vector-quaternion-matrix#6f5c1f8fc569874484b0144d2f0514401d56ec7d"
+source = "git+https://github.com/martinbudden/crate-vector-quaternion-matrix#6de6c43f3037951f3f39bb776ca1cd926072d092"
 dependencies = [
  "derive_more",
  "libm",
