@@ -836,7 +836,6 @@ dependencies = [
  "num-traits",
  "postcard",
  "rand",
- "rustc_version",
  "sequential-storage",
  "serde",
  "vqm",
@@ -953,8 +952,9 @@ checksum = "ebc1c04c71510c7f702b52b7c350734c9ff1295c464a03335b00bb84fc54f853"
 
 [[package]]
 name = "vqm"
-version = "0.1.21"
-source = "git+https://github.com/martinbudden/crate-vector-quaternion-matrix#6de6c43f3037951f3f39bb776ca1cd926072d092"
+version = "0.1.22"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "19eae745192567ee207c247a41be3a05366816cc10d874ebe025e0b5b4e0d5f9"
 dependencies = [
  "derive_more",
  "libm",

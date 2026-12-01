@@ -9,11 +9,12 @@ that is each release may contain incompatible API changes.
 
 Once the API has stabilized this project will adopt semantic versioning, the first release to do so will be `0.2.0`.
 
-## [0.1.18] - 2026-12-xx
+## [0.1.19] - 2026-12-01
 
 ### Changed
 
-- updated to `vqm` version `0.1.xx`.
+- updated to `vqm` version `0.1.22`.
+- moved `MaxSize` trait out of `serde` into `storage`.
 - made `vqm` and `nalgebra` features to support vector filters using either `vqm` or `nalgebra`.
 
 ## [0.1.18] - 2026-11-21
